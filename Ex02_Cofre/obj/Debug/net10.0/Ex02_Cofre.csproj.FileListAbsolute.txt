@@ -1,0 +1,14 @@
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\bin\Debug\net10.0\Ex02_Cofre.exe
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\bin\Debug\net10.0\Ex02_Cofre.deps.json
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\bin\Debug\net10.0\Ex02_Cofre.runtimeconfig.json
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\bin\Debug\net10.0\Ex02_Cofre.dll
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\bin\Debug\net10.0\Ex02_Cofre.pdb
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\obj\Debug\net10.0\Ex02_Cofre.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\obj\Debug\net10.0\Ex02_Cofre.AssemblyInfoInputs.cache
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\obj\Debug\net10.0\Ex02_Cofre.AssemblyInfo.cs
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\obj\Debug\net10.0\Ex02_Cofre.csproj.CoreCompileInputs.cache
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\obj\Debug\net10.0\Ex02_Cofre.dll
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\obj\Debug\net10.0\refint\Ex02_Cofre.dll
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\obj\Debug\net10.0\Ex02_Cofre.pdb
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\obj\Debug\net10.0\Ex02_Cofre.genruntimeconfig.cache
+C:\Users\joaov\afya-poo-atv01\Ex02_Cofre\obj\Debug\net10.0\ref\Ex02_Cofre.dll
